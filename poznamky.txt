@@ -1,0 +1,7 @@
+Projekt: RealEstate Cloud Platform
+Klient: realitni kancelar ABC
+Zamestnanci: 45
+Navstevnici denne: 10000
+Nemovitosti: 2000
+Funkce: vyhledavani, fotky, AI chatbot
+Makleri: 12
