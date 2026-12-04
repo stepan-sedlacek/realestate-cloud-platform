@@ -18,3 +18,4 @@ I am learning to become a Cloud Engineer.
 - Networking
 - Microsoft Azure
 - Docker and Terraform
+- Python basics
